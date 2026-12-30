@@ -45,7 +45,7 @@ if(location.hostname==='www.soundyoung.com'){
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
-<div class="topbar"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 1.9"/></svg> 採預約制看診｜星期一～星期六 9:00～21:00｜預約專線 0910-071-370</div>
+<div class="topbar"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 1.9"/></svg> 採預約制看診｜星期一～星期五 9:00～21:00、星期六 9:00～17:00｜預約專線 0910-071-370</div>
 <header>
   <div class="header-in">
     <a class="logo" href="index.html" aria-label="聲揚聯合治療所 首頁">
@@ -229,7 +229,7 @@ if(location.hostname==='www.soundyoung.com'){
   <details><summary>評估要收費嗎？</summary><div class="ans"><p>初次評估 1,500 元。治療師會先觀察孩子的狀況，告訴你目前的發展位置與建議方向；要不要上課、上哪一種，評估完再決定。</p></div></details>
   <details><summary>一堂課多少錢？</summary><div class="ans"><p>語言治療、職能治療每堂 50 分鐘 1,500 元，平日 17:00 前的時段優惠 1,200 元；小團體治療（1 對 2 或 1 對 3）每堂 50 分鐘 1,200 元。實際安排以評估後與治療師討論的結果為準。<a href="course.html">看課程與收費 →</a></p></div></details>
   <details><summary>可以申請早療補助嗎？</summary><div class="ans"><p>小學入學前、符合資格的發展遲緩兒童，可以申請療育費用補助：一般戶每月最高 4,000 元，低收入戶每月最高 6,000 元。資格認定與申請由苗栗縣兒童發展通報轉介中心受理，金額與資格依苗栗縣政府當年度公告為準。<a href="course.html#subsidy">看補助說明 →</a></p></div></details>
-  <details><summary>看診時間？怎麼預約？</summary><div class="ans"><p>採預約制，星期一～星期六 9:00～21:00。請來電 <a href="tel:0910071370">0910-071-370</a> 或透過 <a href="https://line.me/R/ti/p/@322vxncz" target="_blank" rel="noopener">LINE</a> 預約。</p></div></details>
+  <details><summary>看診時間？怎麼預約？</summary><div class="ans"><p>採預約制，星期一～星期五 9:00～21:00、星期六 9:00～17:00。請來電 <a href="tel:0910071370">0910-071-370</a> 或透過 <a href="https://line.me/R/ti/p/@322vxncz" target="_blank" rel="noopener">LINE</a> 預約。</p></div></details>
   <details><summary>大人也可以來嗎？</summary><div class="ans"><p>可以。除了兒童的語言與職能治療，也提供成人的失語、吞嚥與嗓音治療。<a href="speech.html">看語言治療 →</a></p></div></details>
   <details><summary>有兩個地點，要去哪一個？</summary><div class="ans"><p>聲揚聯合治療所在頭份市維新路 26 號，聲禾語言治療所在頭份市富強一街 59 號，預約時選就近的院區就可以。</p></div></details>
 </div>
@@ -238,7 +238,7 @@ if(location.hostname==='www.soundyoung.com'){
 <div class="center">
   <span class="eyebrow">採預約制看診</span>
   <h2>預約與交通資訊</h2>
-  <p class="sec-sub">請先來電或透過 LINE 預約、諮詢。<span class="hours-badge">診療時間：星期一～星期六 9:00～21:00</span></p>
+  <p class="sec-sub">請先來電或透過 LINE 預約、諮詢。<span class="hours-badge">診療時間：星期一～星期五 9:00～21:00、星期六 9:00～17:00</span></p>
   <p class="tel-row">預約專線 <a class="big-tel" href="tel:0910071370">0910-071-370</a></p>
 </div>
 <div class="grid-2">
@@ -265,7 +265,7 @@ if(location.hostname==='www.soundyoung.com'){
   </div>
   <p class="foot-info">
     採預約制看診，請來電預約、諮詢｜電話 <a href="tel:0910071370">0910-071-370</a><br>
-    診療時間：星期一～星期六 9:00～21:00<br>
+    診療時間：星期一～星期五 9:00～21:00、星期六 9:00～17:00<br>
     聲揚聯合治療所：苗栗縣頭份市維新路 26 號　｜　聲禾語言治療所：苗栗縣頭份市富強一街 59 號
   </p>
   <div class="seo-links">
@@ -364,11 +364,16 @@ if(location.hostname==='www.soundyoung.com'){
       "Tuesday",
       "Wednesday",
       "Thursday",
-      "Friday",
-      "Saturday"
+      "Friday"
      ],
      "opens": "09:00",
      "closes": "21:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "Saturday",
+     "opens": "09:00",
+     "closes": "17:00"
     }
    ],
    "sameAs": [
@@ -418,11 +423,16 @@ if(location.hostname==='www.soundyoung.com'){
       "Tuesday",
       "Wednesday",
       "Thursday",
-      "Friday",
-      "Saturday"
+      "Friday"
      ],
      "opens": "09:00",
      "closes": "21:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": "Saturday",
+     "opens": "09:00",
+     "closes": "17:00"
     }
    ],
    "sameAs": [
