@@ -39,6 +39,15 @@ if(location.hostname==='www.soundyoung.com'){
   });
 }
 </script>
+<style>
+.sub-tel-title{margin:0 0 14px;font-weight:700;color:var(--primary-deep)}
+.sub-tels{list-style:none;margin:0 auto;padding:0;max-width:680px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sub-tels a{display:flex;flex-direction:column;justify-content:center;gap:4px;height:100%;box-sizing:border-box;padding:16px 18px;border-radius:20px;background:#fff;box-shadow:var(--shadow);color:var(--primary-deep);text-decoration:none;text-align:center}
+.sub-tels a:hover,.sub-tels a:focus-visible{background:#f3f8fc}
+.sub-tels span{font-size:.95rem;color:var(--ink-soft)}
+.sub-tels b{font-size:1.25rem;white-space:nowrap}
+@media(max-width:600px){.sub-tels{grid-template-columns:1fr;gap:10px}.sub-tels a{padding:13px 16px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
@@ -100,11 +109,15 @@ if(location.hostname==='www.soundyoung.com'){
   <span class="eyebrow">早療補助</span>
   <h2>小學入學前，符合資格者可以申請早療補助</h2>
   <p class="sec-sub">健保不給付的自費療育項目，小學入學前、符合資格的發展遲緩兒童可以申請療育費用補助——<strong>一般戶每月最高 4,000 元，低收入戶每月最高 6,000 元</strong>。</p>
-  <p class="sec-sub">資格認定、文件審核與撥款作業，統一由 <strong>苗栗縣兒童發展通報轉介中心</strong> 受理。補助怎麼申請、需要準備哪些文件，請直接洽詢轉介中心，他們會依你的情況說明。</p>
-  <div class="cta-row">
-    <a class="btn btn-tel" href="tel:037363511">轉介中心 (037) 363511</a>
-  </div>
-  <p class="fineprint">補助金額與資格依苗栗縣政府當年度公告為準。</p>
+  <p class="sec-sub">資格認定、文件審核與撥款作業，統一由 <strong>各縣市政府社會處及承辦單位</strong> 受理。補助怎麼申請、需要準備哪些文件，請直接洽詢居住地的窗口，他們會依你的情況說明。</p>
+  <p class="sub-tel-title">連絡電話</p>
+  <ul class="sub-tels">
+    <li><a href="tel:037230265"><span>苗栗兒童通報轉介中心</span><b>(037) 230265</b></a></li>
+    <li><a href="tel:035612920"><span>新竹市東區窗口</span><b>03-561-2920</b></a></li>
+    <li><a href="tel:035339762"><span>新竹市北區、香山區窗口</span><b>03-533-9762</b></a></li>
+    <li><a href="tel:036573603"><span>新竹縣兒童發展管理中心</span><b>03-657-3603</b></a></li>
+  </ul>
+  <p class="fineprint">補助金額與資格依各縣市政府當年度公告為準。</p>
 </div></section>
 <section class="bg-paper"><div class="sec-in center">
   <span class="eyebrow">不確定該上哪種課？</span>
